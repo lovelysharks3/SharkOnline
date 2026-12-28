@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\shark\\.ohos\\config\\default_SharkOnline_0J5pdRE8h-SRW8UhmrT5QjAzdNxUHjwD_WEfhEJ6-zQ=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A7D24F04836EA92FD2022855D5E01CF0047EEDBF3876120F88581BE61A77257146E3DD4A12118",
+          "profile": "C:\\Users\\shark\\.ohos\\config\\default_SharkOnline_0J5pdRE8h-SRW8UhmrT5QjAzdNxUHjwD_WEfhEJ6-zQ=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\shark\\.ohos\\config\\default_SharkOnline_0J5pdRE8h-SRW8UhmrT5QjAzdNxUHjwD_WEfhEJ6-zQ=.p12",
+          "storePassword": "0000001A51671FD5C5D6DDB1A4E53553835714EEE69617C89D701276DE13F30E3D48B67455FE8F5218CD"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

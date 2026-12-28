@@ -1,0 +1,51 @@
+interface 主题_类型{
+  浅色:颜色_类型
+  深色:颜色_类型
+}
+export interface 颜色_类型{
+  背景颜色:string
+  卡片颜色:string
+  表头颜色:string
+  表格颜色:string
+  文字颜色:string
+  小字颜色:string
+  线条颜色:string
+  文字标记:string
+  进度条:string
+  蓝:string
+  红:string
+  阴影:ShadowOptions
+  阴影重:ShadowOptions
+}
+export const 主题:主题_类型={
+  浅色:{
+    背景颜色:'#e8e8e8',
+    卡片颜色:'#fafafa',
+    表头颜色:'#d3d3d3',
+    表格颜色:'#f5f5f5',
+    文字颜色:'#000000',
+    小字颜色:'#808080',
+    线条颜色:'rgba(0,0,0,0.1)',
+    文字标记:'#309030',
+    进度条:'#cef2ce',
+    蓝:'#34d0f4',
+    红:'#ff5252',
+    阴影:{radius:8,color:'rgba(0,0,0,0.25)'},
+    阴影重:{radius:12,color:'rgba(0,0,0,0.3)'},
+  },
+  深色:{
+    背景颜色:'#22222a',
+    卡片颜色:'#28283a',
+    表头颜色:'#30304a',
+    表格颜色:'#2c2c3c',
+    文字颜色:'#f5f5f5',
+    小字颜色:'#c0c0c0',
+    线条颜色:'rgba(0,0,0,0.15)',
+    文字标记:'#a0ffa0',
+    进度条:'#80a280',
+    蓝:'#34d0f4',
+    红:'#ff5252',
+    阴影:{radius:16,color:'rgba(0,0,0,0.4)'},
+    阴影重:{radius:24,color:'rgba(0,0,0,0.5)'},
+  }
+}
