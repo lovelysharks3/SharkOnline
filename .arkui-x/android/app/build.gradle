@@ -16,8 +16,7 @@ android {
         applicationId "com.example.sharkonline"
         minSdkVersion 26
         targetSdkVersion 33
-        def _base = new Date(2026, 0, 1, 0, 0, 0).getTime()
-        def _ver = (int)((System.currentTimeMillis() - _base) / 60000)
+        def _ver = (int)(System.currentTimeMillis() / 60000)
         versionCode _ver
         versionName "1.0." + _ver
 
